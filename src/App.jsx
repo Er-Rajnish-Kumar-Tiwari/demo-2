@@ -88,7 +88,7 @@ const SecurityMonitoring = () => {
           <div className="flex justify-between items-center flex-wrap gap-2">
             <img src={logo} alt="Kevlar Defense Logo" className="h-10"/>
             <p>
-              Contact: info@kevlar-defense.com | +44 734 544 3339
+              contact@kevlar-defense.com | +44 734 544 3339
             </p>
           </div>
 
